@@ -1,3 +1,6 @@
+
+    
+
 let products = [
   { id: 1, name: "Product A", price: 100 },
   { id: 2, name: "Product B", price: 200 },
@@ -16,6 +19,7 @@ const getSingleProduct = (req, res) => {
   }
   res.json(product);
 };
+
 //create
 const createProduct = (req, res) => {
   const { name, price } = req.body;
@@ -61,4 +65,10 @@ module.exports = {
   createProduct,
   updateProduct,
   deleteProduct
+
+
+module.exports = {
+  getAllProducts,
+  getSingleProduct
+
 };
